@@ -1,0 +1,44 @@
+[
+    {
+        "id": 2,
+        "title": "Pizza",
+        "amount": 250.0,
+        "category": "Food",
+        "date": "2026-08-01"
+    },
+    {
+        "id": 3,
+        "title": "Coffee",
+        "amount": 10.0,
+        "category": "Food",
+        "date": "2026-08-01"
+    },
+    {
+        "id": 4,
+        "title": "Coffee",
+        "amount": 10.0,
+        "category": "Food",
+        "date": "2026-08-01"
+    },
+    {
+        "id": 5,
+        "title": "Coffee",
+        "amount": 10.0,
+        "category": "Food",
+        "date": "2026-08-01"
+    },
+    {
+        "id": 6,
+        "title": "Coffee",
+        "amount": 10.0,
+        "category": "Food",
+        "date": "2026-08-01"
+    },
+    {
+        "id": 7,
+        "title": "coffee",
+        "amount": 25.0,
+        "category": "food",
+        "date": "2026-08-01"
+    }
+]
